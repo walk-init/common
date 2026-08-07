@@ -1,6 +1,6 @@
 {
 	"name": "@walkcat/common",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "shared components for walkcat microservice system",
 	"main": "dist/index.js",
 	"types": "dist/index.d.ts",

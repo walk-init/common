@@ -1,3 +1,4 @@
-import { RpcStatus } from './enums'
+import { HttpStatusModifier, RpcStatus } from './enums'
+import { convertEnum } from './utils'
 
-export { RpcStatus }
+export { RpcStatus, HttpStatusModifier, convertEnum }
