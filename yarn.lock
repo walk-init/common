@@ -145,15 +145,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nestjs/common@npm:^12.7.4":
-  version: 12.7.4
-  resolution: "@nestjs/common@npm:12.7.4"
+"@nestjs/common@npm:^11.0.0":
+  version: 11.2.14
+  resolution: "@nestjs/common@npm:11.2.14"
   dependencies:
-    "@standard-schema/spec": "npm:1.1.0"
-    file-type: "npm:22.3.0"
+    file-type: "npm:21.3.4"
     iterare: "npm:1.2.1"
     load-esm: "npm:1.0.3"
-    tslib: "npm:2.9.1"
+    tslib: "npm:2.8.1"
     uid: "npm:2.0.2"
   peerDependencies:
     class-transformer: ">=0.4.1"
@@ -165,26 +164,52 @@ __metadata:
       optional: true
     class-validator:
       optional: true
-  checksum: 10c0/c17abe10f37fdd01eacaf109cf84fbbccc2d9c5462aa7dd3276a22cbbcc2fdf10392cb9191ee5e6cf3dc1adf19d23ee08dc7199eb1ee420e9e0869c5bdf2d60e
+  checksum: 10c0/0048e83caf1c0d42f3d085960af2683cfea51ee0425c019a6ab94367ae9b97ba3d97ea6c9479a55f08cf82280c591346b752b23d0275033376e7d6cbce4145c7
   languageName: node
   linkType: hard
 
-"@nestjs/config@npm:^12.1.1":
-  version: 12.1.1
-  resolution: "@nestjs/config@npm:12.1.1"
+"@nestjs/config@npm:^4.0.0":
+  version: 4.0.4
+  resolution: "@nestjs/config@npm:4.0.4"
   dependencies:
-    "@standard-schema/spec": "npm:1.1.0"
-    dotenv: "npm:18.0.3"
-    dotenv-expand: "npm:13.0.0"
-    es-toolkit: "npm:1.53.1"
+    dotenv: "npm:17.4.1"
+    dotenv-expand: "npm:12.0.3"
+    lodash: "npm:4.18.1"
   peerDependencies:
-    "@nestjs/common": ^11.0.0 || ^12.0.0
+    "@nestjs/common": ^10.0.0 || ^11.0.0
     rxjs: ^7.1.0
-  checksum: 10c0/c6931abf2f1729f8ac752ba1879002265cb9b073479b46c6c675f31ef4e00c31abe85010f5cc697fe9e3b8b3ad41b3519ccffd11e8acd78f1cb570ac624fd71f
+  checksum: 10c0/d1cd320a591864a2216fc702cb8fc5abd756de64d7a220494e4176ad5b0d4f0cbb6fe6f614c643efbd9fe59864989cb6644c49a037c60b257204af28535c7964
   languageName: node
   linkType: hard
 
-"@nestjs/microservices@npm:^11.1.24":
+"@nestjs/core@npm:^11.0.0":
+  version: 11.2.14
+  resolution: "@nestjs/core@npm:11.2.14"
+  dependencies:
+    fast-safe-stringify: "npm:2.1.1"
+    iterare: "npm:1.2.1"
+    path-to-regexp: "npm:8.4.2"
+    tslib: "npm:2.8.1"
+    uid: "npm:2.0.2"
+  peerDependencies:
+    "@nestjs/common": ^11.0.0
+    "@nestjs/microservices": ^11.0.0
+    "@nestjs/platform-express": ^11.0.0
+    "@nestjs/websockets": ^11.0.0
+    reflect-metadata: ^0.1.12 || ^0.2.0
+    rxjs: ^7.1.0
+  peerDependenciesMeta:
+    "@nestjs/microservices":
+      optional: true
+    "@nestjs/platform-express":
+      optional: true
+    "@nestjs/websockets":
+      optional: true
+  checksum: 10c0/1af6aebabf2479317bbcb1c7b156babe36fbefa3226cb4aa580ee99a75fd2969f91dd4dc8b5f989a127e9b0d27d14c86e4fec56b8a24aa2ae2ff4c11b44a8ead
+  languageName: node
+  linkType: hard
+
+"@nestjs/microservices@npm:^11.0.0, @nestjs/microservices@npm:^11.1.24":
   version: 11.2.14
   resolution: "@nestjs/microservices@npm:11.2.14"
   dependencies:
@@ -227,64 +252,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nestjs/microservices@npm:^12.7.4":
-  version: 12.7.4
-  resolution: "@nestjs/microservices@npm:12.7.4"
-  dependencies:
-    iterare: "npm:1.2.1"
-    tslib: "npm:2.9.1"
-  peerDependencies:
-    "@grpc/grpc-js": "*"
-    "@nats-io/transport-node": "*"
-    "@nestjs/common": ^12.0.0
-    "@nestjs/core": ^12.0.0
-    "@nestjs/websockets": ^12.0.0
-    amqp-connection-manager: "*"
-    amqplib: "*"
-    cache-manager: "*"
-    ioredis: "*"
-    kafkajs: "*"
-    mqtt: "*"
-    reflect-metadata: ^0.1.12 || ^0.2.0
-    rxjs: ^7.1.0
-  peerDependenciesMeta:
-    "@grpc/grpc-js":
-      optional: true
-    "@nats-io/transport-node":
-      optional: true
-    "@nestjs/websockets":
-      optional: true
-    amqp-connection-manager:
-      optional: true
-    amqplib:
-      optional: true
-    cache-manager:
-      optional: true
-    ioredis:
-      optional: true
-    kafkajs:
-      optional: true
-    mqtt:
-      optional: true
-  checksum: 10c0/019ae50ce112726f93b437eaa5142736c8350c2ace279e990c45f679a46e99d27557536698f9c694e111e922acb846c69d4f135e43fcb46ff304ff5667f2c914
-  languageName: node
-  linkType: hard
-
-"@standard-schema/spec@npm:1.1.0":
-  version: 1.1.0
-  resolution: "@standard-schema/spec@npm:1.1.0"
-  checksum: 10c0/d90f55acde4b2deb983529c87e8025fa693de1a5e8b49ecc6eb84d1fd96328add0e03d7d551442156c7432fd78165b2c26ff561b970a9a881f046abb78d6a526
-  languageName: node
-  linkType: hard
-
-"@tokenizer/inflate@npm:^0.6.0":
-  version: 0.6.1
-  resolution: "@tokenizer/inflate@npm:0.6.1"
+"@tokenizer/inflate@npm:^0.4.1":
+  version: 0.4.1
+  resolution: "@tokenizer/inflate@npm:0.4.1"
   dependencies:
     debug: "npm:^4.4.3"
-    strtok3: "npm:^10.8.0"
-    token-types: "npm:^6.2.0"
-  checksum: 10c0/66563c6e5292d5c680f527727d2a56cf3949d2606bec6ae437e1fe0844e8842b5e3eb049a2679f6a3f183bb25ac41a737f0af18b365ba99de8b03b7295754e5e
+    token-types: "npm:^6.1.1"
+  checksum: 10c0/9817516efe21d1ce3bdfb80a1f94efc8981064ce3873448ba79f4d81d96c0694c484c289bd042d346ae5536cf77f5aa9a367d39c3df700eb610761b7c306b4de
   languageName: node
   linkType: hard
 
@@ -334,14 +308,24 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@walkcat/common@workspace:."
   dependencies:
-    "@nestjs/common": "npm:^12.7.4"
-    "@nestjs/config": "npm:^12.1.1"
-    "@nestjs/microservices": "npm:^12.7.4"
+    "@nestjs/common": "npm:^11.0.0"
+    "@nestjs/config": "npm:^4.0.0"
+    "@nestjs/core": "npm:^11.0.0"
+    "@nestjs/microservices": "npm:^11.0.0"
     "@types/node": "npm:^22.10.7"
     "@walkcat/contracts": "npm:^1.1.3"
     "@walkcat/core": "npm:^1.0.4"
     prettier: "npm:^3.9.5"
+    reflect-metadata: "npm:^0.2.2"
+    rxjs: "npm:^7.8.1"
     typescript: "npm:^5.7.3"
+  peerDependencies:
+    "@nestjs/common": ^11.0.0
+    "@nestjs/config": ^4.0.0 || ^12.0.0
+    "@nestjs/core": ^11.0.0
+    "@nestjs/microservices": ^11.0.0
+    reflect-metadata: ^0.1.12 || ^0.2.0
+    rxjs: ^7.1.0
   languageName: unknown
   linkType: soft
 
@@ -378,54 +362,45 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dotenv-expand@npm:13.0.0":
-  version: 13.0.0
-  resolution: "dotenv-expand@npm:13.0.0"
+"dotenv-expand@npm:12.0.3":
+  version: 12.0.3
+  resolution: "dotenv-expand@npm:12.0.3"
   dependencies:
-    dotenv: "npm:^17.4.2"
-  checksum: 10c0/debebb7807fedebb21078dc661d28d69d373f3a673165afea7f7a8c3b82f0da675e417b2d42c40b1f3d357741c8b24a77d6f4376886092a82456225b3d241b88
+    dotenv: "npm:^16.4.5"
+  checksum: 10c0/0824bdc74fc816a28b0744b7853a23e046602e9616c82121dfdae21ebc13c6e89afeb773e794e97c35d48be2be0a990fbca721ee3869a49c04210a58a3cf296f
   languageName: node
   linkType: hard
 
-"dotenv@npm:18.0.3":
-  version: 18.0.3
-  resolution: "dotenv@npm:18.0.3"
-  bin:
-    dotenv: dist/index.cjs
-  checksum: 10c0/0132d3dba2022808c31d0c8191cd8567351c8a1b932f751237cfe502563b9eaab309754bd66e5965f2ccee887c3527f883e29016cb4d691df8519e7fc3d452fd
+"dotenv@npm:17.4.1":
+  version: 17.4.1
+  resolution: "dotenv@npm:17.4.1"
+  checksum: 10c0/eb6ae592ee1e8f6b7f62e0f0c2827c4f27bbe9e00abe9d7910e06456e63dccd42f011de94da9450a63c07ccc52c318f527c1b56ad8e2c81a1a16314b53d4fd99
   languageName: node
   linkType: hard
 
-"dotenv@npm:^17.4.2":
-  version: 17.4.2
-  resolution: "dotenv@npm:17.4.2"
-  checksum: 10c0/164f8e77a646c8446867d5b588d26ea6005c8ea7c5eb41cf926f6113d23f2191355f6e0cfd95ea9bab98394a5b0a3f1e51a8399711b666fe55cc7b0bd745f942
+"dotenv@npm:^16.4.5":
+  version: 16.6.1
+  resolution: "dotenv@npm:16.6.1"
+  checksum: 10c0/15ce56608326ea0d1d9414a5c8ee6dcf0fffc79d2c16422b4ac2268e7e2d76ff5a572d37ffe747c377de12005f14b3cc22361e79fc7f1061cce81f77d2c973dc
   languageName: node
   linkType: hard
 
-"es-toolkit@npm:1.53.1":
-  version: 1.53.1
-  resolution: "es-toolkit@npm:1.53.1"
-  dependenciesMeta:
-    "@trivago/prettier-plugin-sort-imports@4.3.0":
-      unplugged: true
-    prettier-plugin-sort-re-exports@0.0.1:
-      unplugged: true
-    vitepress-plugin-sandpack@1.1.4:
-      unplugged: true
-  checksum: 10c0/d91b1585acbc7768adbf8767b6c554c4112658fda9ccd5d244db5a853e9ee336dd1269422bc21ff63ec798d39c343b4dde5968c2a05c153163c5b91c2de5abcd
+"fast-safe-stringify@npm:2.1.1":
+  version: 2.1.1
+  resolution: "fast-safe-stringify@npm:2.1.1"
+  checksum: 10c0/d90ec1c963394919828872f21edaa3ad6f1dddd288d2bd4e977027afff09f5db40f94e39536d4646f7e01761d704d72d51dce5af1b93717f3489ef808f5f4e4d
   languageName: node
   linkType: hard
 
-"file-type@npm:22.3.0":
-  version: 22.3.0
-  resolution: "file-type@npm:22.3.0"
+"file-type@npm:21.3.4":
+  version: 21.3.4
+  resolution: "file-type@npm:21.3.4"
   dependencies:
-    "@tokenizer/inflate": "npm:^0.6.0"
-    strtok3: "npm:^10.6.3"
-    token-types: "npm:^6.1.2"
-    uint8array-extras: "npm:^1.6.0"
-  checksum: 10c0/0b592d008da7acb89a79d91d90c9b07a367f3246da323c156180378a933f97045c27428047b167a8913d65818686181b7ca10781d5d9ef8d39c8f62dd765d484
+    "@tokenizer/inflate": "npm:^0.4.1"
+    strtok3: "npm:^10.3.4"
+    token-types: "npm:^6.1.1"
+    uint8array-extras: "npm:^1.4.0"
+  checksum: 10c0/6f15e7538c5d73f9308d2e897365d253a6647a6751bb1b0d85c78aebc02b8976afb7c6c9b3759687a064b1b3d60246e5504746b8f11e38b0d5a1b339087e00d2
   languageName: node
   linkType: hard
 
@@ -473,7 +448,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lodash@npm:^4.17.21":
+"lodash@npm:4.18.1, lodash@npm:^4.17.21":
   version: 4.18.1
   resolution: "lodash@npm:4.18.1"
   checksum: 10c0/757228fc68805c59789e82185135cf85f05d0b2d3d54631d680ca79ec21944ec8314d4533639a14b8bcfbd97a517e78960933041a5af17ecb693ec6eecb99a27
@@ -484,6 +459,13 @@ __metadata:
   version: 2.1.3
   resolution: "ms@npm:2.1.3"
   checksum: 10c0/d924b57e7312b3b63ad21fc5b3dc0af5e78d61a1fc7cfb5457edaf26326bf62be5307cc87ffb6862ef1c2b33b0233cdb5d4f01c4c958cc0d660948b65a287a48
+  languageName: node
+  linkType: hard
+
+"path-to-regexp@npm:8.4.2":
+  version: 8.4.2
+  resolution: "path-to-regexp@npm:8.4.2"
+  checksum: 10c0/05b115c49b47ad252ce05faa32930f643f23769c68b8bcfe78ad833545140c48bbffb3266986d6c8d5db13a64cf12e07e0d72d9882cab830efeefa553533ebaf
   languageName: node
   linkType: hard
 
@@ -503,7 +485,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rxjs@npm:^7.8.2":
+"reflect-metadata@npm:^0.2.2":
+  version: 0.2.2
+  resolution: "reflect-metadata@npm:0.2.2"
+  checksum: 10c0/1cd93a15ea291e420204955544637c264c216e7aac527470e393d54b4bb075f10a17e60d8168ec96600c7e0b9fcc0cb0bb6e91c3fbf5b0d8c9056f04e6ac1ec2
+  languageName: node
+  linkType: hard
+
+"rxjs@npm:^7.8.1, rxjs@npm:^7.8.2":
   version: 7.8.2
   resolution: "rxjs@npm:7.8.2"
   dependencies:
@@ -512,7 +501,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"strtok3@npm:^10.6.3, strtok3@npm:^10.8.0":
+"strtok3@npm:^10.3.4":
   version: 10.10.1
   resolution: "strtok3@npm:10.10.1"
   dependencies:
@@ -521,7 +510,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"token-types@npm:^6.1.2, token-types@npm:^6.2.0":
+"token-types@npm:^6.1.1":
   version: 6.2.1
   resolution: "token-types@npm:6.2.1"
   dependencies:
@@ -539,7 +528,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:2.9.1, tslib@npm:^2.1.0":
+"tslib@npm:^2.1.0":
   version: 2.9.1
   resolution: "tslib@npm:2.9.1"
   checksum: 10c0/8ff46e7a4d19fa62c23483c89cf5ccc3906e742ef6e6d60bd3826b686143b300b4f6f04161cc1cf31a6b11fe70e1058ae4d4e4a108b5c68326d469684736a83c
@@ -575,7 +564,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"uint8array-extras@npm:^1.6.0":
+"uint8array-extras@npm:^1.4.0":
   version: 1.6.0
   resolution: "uint8array-extras@npm:1.6.0"
   checksum: 10c0/d53177c025ebea31af1e445abd474027b66341a56f207f352a5a486aa1d492e228bbc883dc4a51ea8358bb88d60a019351e20a92dd17c2ef8326e29fbad57127
